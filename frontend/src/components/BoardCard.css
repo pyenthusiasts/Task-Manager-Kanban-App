@@ -1,0 +1,58 @@
+.board-card {
+  position: relative;
+  display: block;
+  padding: 20px;
+  border-radius: 3px;
+  text-decoration: none;
+  color: white;
+  min-height: 120px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+  cursor: pointer;
+}
+
+.board-card:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.board-card-content {
+  position: relative;
+  z-index: 1;
+}
+
+.board-card-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.board-card-description {
+  font-size: 14px;
+  opacity: 0.9;
+  line-height: 1.4;
+}
+
+.board-card-delete {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: 3px;
+  background-color: rgba(0, 0, 0, 0.2);
+  color: white;
+  font-size: 24px;
+  line-height: 1;
+  opacity: 0;
+  transition: opacity 0.2s ease, background-color 0.2s ease;
+  z-index: 2;
+}
+
+.board-card:hover .board-card-delete {
+  opacity: 1;
+}
+
+.board-card-delete:hover {
+  background-color: rgba(0, 0, 0, 0.4);
+}

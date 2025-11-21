@@ -1,0 +1,15 @@
+**/.git
+**/.gitignore
+**/.vscode
+**/.idea
+**/node_modules
+**/dist
+**/build
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+**/.coverage
+**/venv
+**/.env
+**/README.md
+**/docker-compose.yml

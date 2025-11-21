@@ -1,0 +1,109 @@
+.list-column {
+  background-color: var(--hover-background);
+  border-radius: 3px;
+  width: 272px;
+  min-width: 272px;
+  max-height: calc(100vh - 180px);
+  display: flex;
+  flex-direction: column;
+}
+
+.list-header {
+  padding: 10px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.list-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 3px;
+  flex: 1;
+  margin: 0;
+}
+
+.list-title:hover {
+  background-color: rgba(9, 30, 66, 0.08);
+}
+
+.list-title-input {
+  font-size: 14px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border: 2px solid var(--primary-color);
+  border-radius: 3px;
+  flex: 1;
+}
+
+.list-delete {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: 3px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 24px;
+  line-height: 1;
+  opacity: 0;
+  transition: opacity 0.2s ease, background-color 0.2s ease;
+}
+
+.list-column:hover .list-delete {
+  opacity: 1;
+}
+
+.list-delete:hover {
+  background-color: rgba(9, 30, 66, 0.08);
+  color: var(--danger-color);
+}
+
+.list-cards {
+  padding: 0 8px;
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.list-footer {
+  padding: 8px;
+}
+
+.add-card-button {
+  width: 100%;
+  text-align: left;
+  padding: 8px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 14px;
+  border-radius: 3px;
+  transition: background-color 0.2s ease;
+}
+
+.add-card-button:hover {
+  background-color: rgba(9, 30, 66, 0.08);
+  color: var(--text-primary);
+}
+
+.add-card-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.add-card-form textarea {
+  resize: none;
+  padding: 8px;
+  font-size: 14px;
+  border: none;
+  border-radius: 3px;
+  box-shadow: 0 1px 0 rgba(9, 30, 66, 0.25);
+}
+
+.add-card-actions {
+  display: flex;
+  gap: 8px;
+}

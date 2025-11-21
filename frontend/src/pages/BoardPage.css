@@ -1,0 +1,83 @@
+.board-page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 56px);
+}
+
+.board-header {
+  padding: 16px 20px;
+  background-color: rgba(0, 0, 0, 0.15);
+}
+
+.board-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: white;
+  margin: 0;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.board-content {
+  flex: 1;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 20px;
+}
+
+.lists-container {
+  display: flex;
+  gap: 12px;
+  min-height: 100%;
+  padding-bottom: 20px;
+}
+
+.add-list-column {
+  min-width: 272px;
+  max-width: 272px;
+}
+
+.add-list-button {
+  width: 100%;
+  text-align: left;
+  padding: 12px;
+  background-color: rgba(255, 255, 255, 0.24);
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 3px;
+  transition: background-color 0.2s ease;
+}
+
+.add-list-button:hover {
+  background-color: rgba(255, 255, 255, 0.32);
+}
+
+.add-list-form {
+  background-color: var(--hover-background);
+  border-radius: 3px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.add-list-form input {
+  padding: 8px;
+  font-size: 14px;
+  border: 2px solid var(--primary-color);
+}
+
+.add-list-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.error-state {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 56px);
+  font-size: 18px;
+  color: var(--text-secondary);
+}
